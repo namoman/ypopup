@@ -21,3 +21,6 @@ docs/share/
 *.DotSettings.user
 .DS_Store
 Thumbs.db
+node_modules/
+.cloudflare/
+.wrangler/

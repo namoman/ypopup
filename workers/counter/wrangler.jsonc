@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ypopup-counter",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ypopup-counter-db",
+      "database_id": "d22a9cd0-68e1-4b4c-a979-d43665c98217"
+    }
+  ]
+}

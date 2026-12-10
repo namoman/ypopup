@@ -1062,7 +1062,7 @@
 
     <!-- Footer -->
     <div class="footer-bar">
-        <div class="counter">0 0 0 7 3 0</div><br>
+        <div class="counter" id="visitorCounter">0 0 0 7 3 0</div><br>
         © 2026 namoman. All rights reserved.<br>
         <a href="https://namoman.com" target="_blank">namoman.com</a>
         &nbsp;|&nbsp;
@@ -1096,6 +1096,36 @@
     document.addEventListener('click', () => {
         familySitePopup.classList.remove('show');
     });
+
+    (async function updateVisitorCounter() {
+        const counterEl = document.getElementById('visitorCounter');
+        if (!counterEl) return;
+
+        const COUNTER_API = 'https://ypopup-counter.namolove.workers.dev';
+        const STORAGE_KEY = 'ypopup_counted';
+
+        try {
+            const alreadyCounted = sessionStorage.getItem(STORAGE_KEY) === '1';
+            const res = await fetch(
+                alreadyCounted ? `${COUNTER_API}/count` : `${COUNTER_API}/hit`,
+                { method: alreadyCounted ? 'GET' : 'POST' }
+            );
+            if (!res.ok) return;
+
+            const data = await res.json();
+            if (typeof data.count === 'number') {
+                if (!alreadyCounted) {
+                    sessionStorage.setItem(STORAGE_KEY, '1');
+                }
+                counterEl.textContent = String(data.count)
+                    .padStart(6, '0')
+                    .split('')
+                    .join(' ');
+            }
+        } catch {
+            // Keep fallback counter text when offline or blocked
+        }
+    })();
 </script>
 </body>
 </html>
