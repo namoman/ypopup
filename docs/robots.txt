@@ -1,0 +1,5 @@
+# robots.txt — ypopup.namo.page
+User-agent: *
+Allow: /
+
+Sitemap: https://ypopup.namo.page/sitemap.xml
