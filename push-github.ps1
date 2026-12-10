@@ -59,4 +59,4 @@ Invoke-Git @('push', 'origin', $branch)
 
 Write-Host ""
 Write-Host "완료: https://github.com/namoman/ypopup" -ForegroundColor Green
-Write-Host "Pages: https://namoman.github.io/ypopup/" -ForegroundColor Green
+Write-Host "Pages: https://ypopup.namo.page/" -ForegroundColor Green

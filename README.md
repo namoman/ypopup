@@ -3,7 +3,7 @@
 2000년대 **X-Popup(빨간전화기)** 오마주 — Windows 11 호환 LAN 메신저입니다.  
 같은 네트워크(같은 IP 대역)에 있는 PC끼리 쪽지·파일·공유폴더를 주고받을 수 있습니다.
 
-**다운로드:** [https://namoman.github.io/ypopup/](https://namoman.github.io/ypopup/)
+**다운로드:** [https://ypopup.namo.page/](https://ypopup.namo.page/)
 
 ## 기능
 
@@ -105,7 +105,7 @@ dotnet run --project src\Ypopup.Desktop\Ypopup.Desktop.csproj -c Release
 | `Y-popup-net8-<버전>.exe` | Windows Framework-dependent. [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0) 필요 |
 | `Y-popup-osx-*-<버전>.zip` | macOS (arm64 / Intel) — 압축 해제 후 `Y-popup.app` 실행 |
 
-다운로드는 [GitHub Releases](https://github.com/namoman/ypopup/releases) 또는 [GitHub Pages](https://namoman.github.io/ypopup/)에서 가능합니다.
+다운로드는 [GitHub Releases](https://github.com/namoman/ypopup/releases) 또는 [GitHub Pages](https://ypopup.namo.page/)에서 가능합니다.
 
 ## 사용 방법
 
